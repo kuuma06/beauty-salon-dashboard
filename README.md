@@ -1,75 +1,70 @@
-# React + TypeScript + Vite
+# 💇 Beauty Salon Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A reservation management dashboard for beauty salons built with React and TypeScript.
 
-Currently, two official plugins are available:
+This project was created to practice modern React development while following a practical development workflow, including requirements definition, data modeling, component design, and implementation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Why this project?
 
-## React Compiler
+This project was created to strengthen my React and TypeScript skills while building an application based on a real-world business scenario.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Development Policy
 
-## Expanding the ESLint configuration
+This project focuses on:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Maintainability
+- Type safety
+- Reusable component design
+- Separation of concerns
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📷 Screenshots
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Coming soon...
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## ✨ Features
 
-```
+- [ ] Reservation List
+- [ ] Search Reservations
+- [ ] Status Filter
+- [ ] Reservation Detail
+- [ ] Create Reservation
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🛠 Tech Stack
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- React
+- TypeScript
+- Vite
+- React Router
+- MUI
+- ESLint
+- Prettier
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 📖 Documents
 
-```
+- [Requirements](./docs/requirements.md)
+- [Data Model](./docs/data-model.md)
+- [Screen Design](./docs/screen-design.md)
+- [Component Design](./docs/component-design.md)
+
+## Architecture
+
+This project follows a component-based architecture.
+
+- Pages
+- Components
+- Hooks
+- Router
+- Types
+- Utils
+
+## 🚀 Setup
+
+Coming soon...
+
+## 🚀 Future Improvements
+
+- Edit reservation
+- Delete reservation
+- Dashboard summary
+- Responsive optimization
+- Unit tests
